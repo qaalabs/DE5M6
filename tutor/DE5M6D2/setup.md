@@ -4,7 +4,7 @@
 
 ### Clone the M6 files
 
-- https://qaalabs.github.io/DE5M6/day2/20-clone-repo/
+- https://qaalabs.github.io/DE5M6/git-clone/
 
 ### Logon to Azure & MS Fabric
 

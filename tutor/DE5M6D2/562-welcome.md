@@ -10,7 +10,7 @@
 https://bud.sso.app.qa.com/lab/microsoft-fabric-playground/
 
 ## Clone files
-https://qaalabs.github.io/DE5M6/day2/20-clone-repo/
+https://qaalabs.github.io/DE5M6/git-clone/
 
-Clone:|https://qaalabs.github.io/DE5M6/day2/20-clone-repo/
+Clone:|https://qaalabs.github.io/DE5M6/git-clone/
 ```

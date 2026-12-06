@@ -4,7 +4,7 @@
 
 **For those on LOD:**
 
-- https://qaalabs.github.io/DE5M6/day3/30-clone-repo/
+- https://qaalabs.github.io/DE5M6/git-clone/
 
 **Logon to MS Fabric:**
 
@@ -20,6 +20,6 @@
 
 ### Text for pasting into VM Paste
 ```text
-Files:|https://qaalabs.github.io/DE5M6/day3/30-clone-repo/
+Files:|https://qaalabs.github.io/DE5M6/git-clone/
 Logon:|https://qaalabs.github.io/DE5M6/labs/run-inside-vm/
 ```

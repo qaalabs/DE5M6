@@ -1,5 +1,8 @@
 ## 🧪 <mark>Monitor Fabric Activity in the Monitoring Hub</mark>
 
+- First check they are still in the playground and signed in to Azure & MS Fabric in the VM - it runs for 7 hours, so the morning session should still be live
+- Lost it? Restart (https://bud.sso.app.qa.com/lab/microsoft-fabric-playground/) and log on again - their Dataflows Gen2 workspace will be gone, so they create a new workspace/lakehouse first
+
 <span style="background-color: orange;">Give learners the link:</span> 
 https://qaalabs.github.io/DE5M6/day1/12-monitor-hub/
 

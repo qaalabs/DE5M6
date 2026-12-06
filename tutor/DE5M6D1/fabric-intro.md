@@ -1,6 +1,6 @@
 ## <mark>Get them to logon to Azure & MS Fabric in the VM</mark>
 
-- The playground was started during VM setup, so it should now show **Ready**
+- The playground was started in the Fabric setup block, so it should now show **Ready**
 - Anyone who didn't start it: https://bud.sso.app.qa.com/lab/microsoft-fabric-playground/
 
 ### Then explain how to logon

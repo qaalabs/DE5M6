@@ -1,10 +1,14 @@
-## <mark>Check they are still in the **MS Fabric Playground**</mark>
+## <mark>Start the MS Fabric Playground</mark>
 
-- The playground runs for 7 hours, so this morning's lab should still be live
-- Get them back into the VM and check Azure & MS Fabric are still signed in
+- Started on their **own machine**, not the VM
+- It takes about 20 minutes to be ready - ask for progress % in the chat
+- If it errors or dies, they restart it - this happened to 2 learners on 19 Oct and both were ready in time
+- The playground runs for 7 hours, so starting it now covers the whole day
+- They don't log on yet - that is done with Introduction to Microsoft Fabric before the first lab
 
-### Only if someone ended their lab or lost it
+### Instructions for the chat
 
-- Restart: https://bud.sso.app.qa.com/lab/microsoft-fabric-playground/
-- Then logon to Azure & MS Fabric in the VM
-- Their Dataflows Gen2 workspace will be gone ~ *they will need to create a new workspace/lakehouse for the Monitor Hub lab*
+```text
+## Start MS Fabric Playground ~ on your own machine, not the VM
+https://bud.sso.app.qa.com/lab/microsoft-fabric-playground/
+```
