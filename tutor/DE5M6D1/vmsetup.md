@@ -13,6 +13,6 @@
 ## Clone the repo
 https://qaalabs.github.io/DE5M6/day1/10-clone-repo/
 
-## Start MS Fabric Pplayground
+## Start MS Fabric Playground
 https://bud.sso.app.qa.com/lab/microsoft-fabric-playground/
 ```

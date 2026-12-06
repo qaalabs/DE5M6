@@ -5,4 +5,4 @@
 - Open `index.html` — find `SLA_TARGET`
 - Change the value — does the dashboard respond?
 
-- https://qaalabs.github.io/DE5M6/day3/bz-forecast/
+- https://qaalabs.github.io/DE5M6/day3/bikezelo-forecast/
