@@ -4,22 +4,22 @@
 
 ### Session 1
 
-- `09:50` **Slides**: 🌅 Welcome to day 1 of module 6 (10 mins)
-- `10:00` **Discussion**: [System failure impact](day1/system-failure.md) (10 mins)
-- `10:10` **Slides**: [Why monitor?](day1/why-monitor.md) (10 mins)
-- `10:20` **Breakout**: [👥 Status page analysis](day1/status-page-analysis.md) (10 mins)
-- `10:30` **Report-Back**: [Status page analysis](day1/status-page-report-back.md) (10 mins)
+- `09:30` **Slides**: 🌅 Welcome to day 1 of module 6 (10 mins)
+- `10:00` **Setup**: Logon to Azure and MS Fabric (20 mins)
+- `10:20` **Discussion**: [System failure impact](day1/system-failure.md) (10 mins)
 
 ### Session 2
 
-- `11:00` **Slides**: [Introduction to Microsoft Fabric](labs/run-inside-vm.md) (10 mins)
-- `11:10` **Practice**: [Lab 1.1 - Create Fabric lakehouse](labs/00-fabric-warmup.md) (30 mins)
+- `10:50` **Breakout**: [👥 Status page analysis](day1/status-page-analysis.md) (10 mins)
+- `11:00` **Report-Back**: [Status page analysis](day1/status-page-report-back.md) (10 mins)
+- `11:10` **Slides**: [Introduction to Microsoft Fabric](labs/run-inside-vm.md) (10 mins)
+- `11:20` **Practice**: [Lab 1.1 - Create Fabric lakehouse](labs/00-fabric-warmup.md) (20 mins)
 - `11:40` **Discussion**: Debrief about the lab (10 mins)
-- `11:50` **Practice**: [Lab 1.2 - Dataflows Gen2](labs/05-dataflows-gen2.md) (30 mins)
+- `11:50` **Slides**: [Why monitor?](day1/why-monitor.md) (10 mins)
+- `12:00` **Practice**: [Lab 1.2 - Dataflows Gen2](labs/05-dataflows-gen2.md) (20 mins)
 
 ### Session 3
 
-- `13:20` **Setup**: Logon to Azure and MS Fabric (10 mins)
 - `13:30` **Practice**: [Lab 1.3 - Monitor hub](day1/12-monitor-hub.md) (30 mins)
 - `14:00` **Practice**: [Lab 1.4 - Monitor warehouse](labs/06c-monitor-data-warehouse.md) (30 mins)
 - `14:30` **Discussion**: [Monitoring tools](day1/monitoring-tools.md) (10 mins)
