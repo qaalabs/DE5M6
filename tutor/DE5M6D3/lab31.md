@@ -13,9 +13,9 @@ Files are in `M6/day3/` in the learner repo clone (`https://github.com/QAADE5/M6
 ### Text for WebEx chat
 ```text
 ## Lab 3.1 ~ Medallion Architecture
-https://qaalabs.github.io/DE5M6/labs/31-medallion/
+https://qaalabs.github.io/DE5M6/day3/31-medallion/
 
-Lab 3.1:|https://qaalabs.github.io/DE5M6/labs/31-medallion/
+Lab 3.1:|https://qaalabs.github.io/DE5M6/day3/31-medallion/
 ```
 
 ---

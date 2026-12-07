@@ -1,4 +1,4 @@
-# Monitor Fabric Activity in the Monitoring Hub
+# Lab 1.3 ~ Monitor Hub
 
 !!! info "Reuse your workspace from the Dataflows Gen2 lab"
     You already have a workspace and lakehouse from this morning's **Dataflows Gen2** lab - use those instead of creating new ones. Open the workspace you created earlier and pick up from Step 1 below.

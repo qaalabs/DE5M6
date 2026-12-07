@@ -7,9 +7,11 @@
 
 <hr>
 
-### Instructions for the chat
+### Instructions for the WebEx chat
 
 ```text
 ## Clone the repo
 https://qaalabs.github.io/DE5M6/git-clone/
+
+Clone:|https://qaalabs.github.io/DE5M6/git-clone/
 ```
