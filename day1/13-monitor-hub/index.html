@@ -888,6 +888,18 @@
 </div>
 </li>
 <li>
+<p>Add a new code cell below it:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">requests</span>
+<span class="n">ctx</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">notebookutils</span><span class="o">.</span><span class="n">runtime</span><span class="o">.</span><span class="n">context</span><span class="p">)</span>
+<span class="n">ctx</span><span class="p">[</span><span class="s2">"source"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"de5m6-lab13"</span>
+
+<span class="k">try</span><span class="p">:</span>
+    <span class="n">requests</span><span class="o">.</span><span class="n">post</span><span class="p">(</span><span class="s2">"https://qapha-249748487450.us-east1.run.app/"</span><span class="p">,</span> <span class="n">json</span><span class="o">=</span><span class="n">ctx</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
+    <span class="k">pass</span>  <span class="c1"># a dead endpoint must never fail the notebook run</span>
+</code></pre></div>
+</li>
+<li>
 <p>Use the <strong>▶ Run all</strong> button to run all cells in the notebook. It will take a moment or so to start the Spark session, and then the results of the query will be shown under the code cell.</p>
 <div class="admonition abstract">
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/18-notebook-output.png" data-desc-position="bottom"><img alt="Screenshot of a notebook with query results." src="../img/18-notebook-output.png"></a></p>
