@@ -5,9 +5,13 @@
       
       
       
-        <link rel="canonical" href="https://qaalabs.github.io/DE5M6/labs/18-monitor-hub/">
+        <link rel="canonical" href="https://qaalabs.github.io/DE5M6/day1/alert-design/">
       
       
+        <link rel="prev" href="../14-monitor-data-warehouse/">
+      
+      
+        <link rel="next" href="../cloud-monitoring-comparison/">
       
       
         
@@ -18,7 +22,7 @@
     
     
       
-        <title>Monitor Fabric Activity in the Monitoring Hub - Module 6 - Data Operations</title>
+        <title>Design an alert - Module 6 - Data Operations</title>
       
     
     
@@ -69,7 +73,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#monitor-fabric-activity-in-the-monitoring-hub" class="md-skip">
+        <a href="#design-an-alert" class="md-skip">
           Skip to content
         </a>
       
@@ -105,7 +109,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Monitor Fabric Activity in the Monitoring Hub
+              Design an alert
             
           </span>
         </div>
@@ -364,18 +368,20 @@
       
   
   
+    
   
   
+  
     
     
     
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked="">
         
           
           <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
@@ -396,7 +402,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
@@ -442,7 +448,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../day1/status-page-report-back/" class="md-nav__link">
+      <a href="../status-page-report-back/" class="md-nav__link">
         
   
   
@@ -470,7 +476,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../run-inside-vm/" class="md-nav__link">
+      <a href="../../labs/run-inside-vm/" class="md-nav__link">
         
   
   
@@ -498,14 +504,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../00-fabric-warmup/" class="md-nav__link">
+      <a href="../11-fabric-warmup/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Lab 1.1 - Create Fabric lakehouse
+    Lab 1.1 ~ Create Fabric lakehouse
   
 
     
@@ -526,14 +532,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../05-dataflows-gen2/" class="md-nav__link">
+      <a href="../12-dataflows-gen2/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Lab 1.2 - Dataflows Gen2
+    Lab 1.2 ~ Dataflows Gen2
   
 
     
@@ -554,14 +560,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../day1/12-monitor-hub/" class="md-nav__link">
+      <a href="../13-monitor-hub/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Lab 1.3 - Monitor hub
+    Lab 1.3 ~ Monitor hub
   
 
     
@@ -582,14 +588,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../06c-monitor-data-warehouse/" class="md-nav__link">
+      <a href="../14-monitor-data-warehouse/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Lab 1.4 - Monitor warehouse
+    Lab 1.4 ~ Monitor warehouse
   
 
     
@@ -607,10 +613,129 @@
                 
   
   
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design an alert
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design an alert
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#step-1-pick-two-things-to-alert-on" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Pick two things to alert on
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-2-design-each-alert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Design each alert
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-3-share" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Share
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
   
   
     <li class="md-nav__item">
-      <a href="../../day1/cloud-monitoring-comparison/" class="md-nav__link">
+      <a href="../cloud-monitoring-comparison/" class="md-nav__link">
         
   
   
@@ -682,10 +807,97 @@
 
 
 
-<h1 id="monitor-fabric-activity-in-the-monitoring-hub">Monitor Fabric Activity in the Monitoring Hub</h1>
-<p>The monitoring hub in Microsoft Fabric provides a central place where you can monitor activity. You can use the monitoring hub to review events related to items you have permission to view.</p>
-<h2 id="instructions">Instructions</h2>
-<p>To access the instructions click here: <a href="https://qaalabs.github.io/fabric/monitor-hub/">https://qaalabs.github.io/fabric/monitor-hub/</a></p><div id="quiz-progress-sidebar" aria-label="Quiz Progress" style="display: none;">
+<h1 id="design-an-alert">Design an Alert</h1>
+<div class="admonition abstract">
+<p class="admonition-title">K1: Processes to monitor and optimise the performance of the availability, management and performance of data product.</p>
+</div>
+<p>Monitoring only helps if someone finds out when something goes wrong. Today you have looked at failed and slow runs in the Monitor Hub and at slow queries in Query Insights. Now decide which of those should wake someone up.</p>
+<p>This is an individual activity. Spend about 15 minutes designing your alerts, then be ready to share one with the class.</p>
+<h2 id="step-1-pick-two-things-to-alert-on">Step 1: Pick two things to alert on</h2>
+<p>Choose two things you saw in today's labs, or two things from your own work. For example:</p>
+<ul>
+<li>A dataflow or notebook run that <strong>failed</strong> (Monitor Hub)</li>
+<li>A run that took <strong>much longer than usual</strong> (Monitor Hub - run history)</li>
+<li>A query that is <strong>slow</strong> or runs <strong>far more often</strong> than expected (Query Insights)</li>
+<li>A pipeline that <strong>didn't run at all</strong> when it should have</li>
+</ul>
+<h2 id="step-2-design-each-alert">Step 2: Design each alert</h2>
+<p>For each one, answer these questions:</p>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Think about</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What</strong> are you watching?</td>
+<td>A run status, a duration, a row count, a query time</td>
+</tr>
+<tr>
+<td><strong>When</strong> does it fire?</td>
+<td>The threshold - "failed", "over 2x the usual time", "no run by 07:00"</td>
+</tr>
+<tr>
+<td><strong>Warning or failure?</strong></td>
+<td>Can it wait until morning, or does someone need to act now?</td>
+</tr>
+<tr>
+<td><strong>Who</strong> is told?</td>
+<td>The data team, the on-call engineer, the report owners, the users?</td>
+</tr>
+<tr>
+<td><strong>How</strong> are they told?</td>
+<td>Email, Teams, a ticket, a dashboard - and how quickly?</td>
+</tr>
+<tr>
+<td><strong>What do they do first?</strong></td>
+<td>The first check or action when the alert arrives</td>
+</tr>
+</tbody>
+</table>
+<h2 id="example">Example</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What</td>
+<td>The nightly sales dataflow run status</td>
+</tr>
+<tr>
+<td>When</td>
+<td>The run fails, or hasn't finished by 06:30</td>
+</tr>
+<tr>
+<td>Warning or failure</td>
+<td>Failure - the sales report is used at 08:00</td>
+</tr>
+<tr>
+<td>Who</td>
+<td>Data engineer on call, then the sales report owner if it isn't fixed by 07:30</td>
+</tr>
+<tr>
+<td>How</td>
+<td>Teams message to the on-call engineer straight away</td>
+</tr>
+<tr>
+<td>First action</td>
+<td>Check the run's error in the Monitor Hub and decide: rerun or escalate</td>
+</tr>
+</tbody>
+</table>
+<h2 id="step-3-share">Step 3: Share</h2>
+<p>Post <strong>one</strong> of your alerts in the chat, using the six headings above. Your trainer will pick a few to talk through.</p>
+<div class="admonition tip">
+<p class="admonition-title">Too many alerts is a problem too</p>
+<p>If everything alerts, people stop reading the alerts. For each one, ask: would I want to be woken up by this?</p>
+</div><div id="quiz-progress-sidebar" aria-label="Quiz Progress" style="display: none;">
   <!-- mkdocs-quiz progress sidebar (desktop) -->
   <label class="md-nav__title">
     <span class="md-nav__icon md-icon"></span>
