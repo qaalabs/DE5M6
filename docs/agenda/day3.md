@@ -12,16 +12,16 @@
 ## Session 2
 
 - **Setup**: [Setup MS Fabric playground](../labs/run-inside-vm.md)
-- **Activity**: [Lab 3.1 - Medallion architecture](../labs/31-medallion.md)
+- **Activity**: [Lab 3.1 ~ Medallion architecture](../day3/31-medallion.md)
 - **Discussion**: Data quality ~ Medallion architecture
-- **Practice**: [Lab 3.2 - Deployment pipelines](../labs/21-deployment-pipelines.md)
+- **Practice**: [Lab 3.2 ~ Deployment pipelines](../day3/32-deployment-pipelines.md)
 
 ## 🥪🥤 Lunch break
 
 ## Session 3
 
 - **Demo**: [Bikezelo walkthrough](https://github.com/ingwaneorg/bikezelo)
-- **Activity**: [Lab 3.3 - Clone, setup & run Bikezelo](../day3/bikezelo-activity.md)
+- **Activity**: [Lab 3.3 ~ Clone, setup & run Bikezelo](../day3/bikezelo-activity.md)
 - **Practice**: [Lab 3.4 ~ Uncomment the rules](../day3/bikezelo-rules.md)
 - **Practice**: [Lab 3.5 ~ How does bikezelo forecast?](../day3/bikezelo-forecast.md)
 - **Discussion**: Is it a warning or a failure?

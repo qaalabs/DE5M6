@@ -10,12 +10,12 @@ docs_dir: ../docs
 nav:
   - "Day 2 ~ Incident Response":
     - "Setup VM and MS Fabric playground": labs/run-inside-vm.md
-    - "Lab 2.1 - Ingest data pipeline": day2/21-ingest-pipeline.md
-    - "Lab 2.2 - Notebook breaks pipeline": day2/22-notebook-breaks.md
-    - "Lab 2.3 - Bad data received": day2/23-bad-data.md
-    - "Lab 2.4 - Schema breaks the pipeline": day2/24-broken-schema.md
-    - "Lab 2.5 - Run concurrent pipelines": day2/25-concurrent-runs.md
-    - "Lab ~ Data Activator": labs/11-data-activator.md
+    - "Lab 2.1 ~ Ingest data pipeline": day2/21-ingest-pipeline.md
+    - "Lab 2.2 ~ Notebook breaks pipeline": day2/22-notebook-breaks.md
+    - "Lab 2.3 ~ Bad data received": day2/23-bad-data.md
+    - "Lab 2.4 ~ Schema breaks the pipeline": day2/24-broken-schema.md
+    - "Lab 2.5 ~ Run concurrent pipelines": day2/25-concurrent-runs.md
+    - "Lab 2.7 ~ Data Activator": day2/27-data-activator.md
     - "Incident communication": day2/incident-response-prep.md
 
 # Theme
