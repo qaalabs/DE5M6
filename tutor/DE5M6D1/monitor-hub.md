@@ -11,6 +11,11 @@
 - Monitor history for an item
 - Customize monitoring hub views
 
+### Tracking
+
+- Step 2 notebook has a qapha cell (`de5m6-lab13`) - check the qapha tutor dashboard, /progress page, to see who has reached it
+- Only shows the notebook step - the dataflow and monitor hub steps can't be tracked
+
 ### Instructions for the chat
 ```text
 ## Monitoring Hub

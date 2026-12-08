@@ -2,6 +2,10 @@
 
 !!! abstract "K1: Processes to monitor and optimise the performance of the availability, management and performance of data product."
 
+!!! abstract "S18: Develop simple forecasts and monitoring tools to anticipate or respond immediately to outages and incidents."
+
+!!! abstract "S19: Identify and escalate risks with suggested mitigation/resolutions as appropriate."
+
 Monitoring only helps if someone finds out when something goes wrong. Today you have looked at failed and slow runs in the Monitor Hub and at slow queries in Query Insights. Now decide which of those should wake someone up.
 
 This is an individual activity. Spend about 15 minutes designing your alerts, then be ready to share one with the class.

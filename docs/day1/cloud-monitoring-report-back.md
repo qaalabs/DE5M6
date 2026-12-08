@@ -1,5 +1,14 @@
 # Cloud Monitoring ~ Report Back
 
+## Groups
+
+- Group 1: AWS Monitoring
+- Group 2: Google Cloud Monitoring
+- Group 3: Microsoft Azure and Fabric
+- Group 4: Databricks Monitoring
+
+---
+
 ## Core Monitoring Capabilities
 
 1. What can you monitor?

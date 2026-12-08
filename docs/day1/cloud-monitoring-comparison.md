@@ -11,30 +11,34 @@ Each group will be assigned a different platform to research:
 
 ### Group 1: AWS Monitoring
 
-- CloudWatch (metrics, logs, dashboards)
-- AWS X-Ray (distributed tracing)
-- AWS Data Pipeline monitoring
+- CloudWatch (metrics, logs, dashboards, alarms)
+- AWS CloudTrail (who did what, where and when)
+- Amazon EventBridge (react to events, e.g. a failed job)
+- Data pipeline monitoring in AWS Glue / Step Functions
 
 
 ### Group 2: Google Cloud Monitoring
 
 - Cloud Monitoring (formerly Stackdriver)
-- Cloud Logging
-- Data pipeline monitoring in Cloud Composer/Dataflow
+- Cloud Logging and Cloud Audit Logs
+- Cloud Trace (distributed tracing)
+- Data pipeline monitoring in Cloud Composer / Dataflow
 
 
-### Group 3: Azure Monitoring (beyond Fabric)
+### Group 3: Microsoft Azure and Fabric
 
-- Azure Monitor
-- Application Insights  
-- Data Factory monitoring vs Fabric monitoring
+- Azure Monitor (metrics, alerts, Log Analytics)
+- Azure Activity Log (who did what, where and when)
+- Fabric workspace monitoring and the Capacity Metrics app
+- Activator (alerts on data and events)
+- What does Azure add that the Fabric Monitor Hub doesn't show you?
 
 
-### Group 4: Fabric Deep Dive *(if enough groups)*
+### Group 4: Databricks Monitoring
 
-- Advanced Fabric monitoring features
-- Integration with Azure Monitor
-- Comparison with other Azure data services
+- Lakeflow Jobs run history, notifications and alerts
+- System tables for job runs, compute and billing
+- Data quality monitoring on tables (data profiling and anomaly detection)
 
 ---
 
