@@ -1,5 +1,6 @@
 labs/run-inside-vm.md
 git-clone.md
+day2/26-stretch.md
 day2/group-blaze.md
 day2/group-ember.md
 day2/group-ignis.md

@@ -159,11 +159,13 @@ In this lab you'll build a pipeline that you rerun several times today, against 
 
 2. Select **New item**, search for **Pipeline**, and create one named `Ingest Sales Data`.
 
-3. On the **Activities** tab, add a **Notebook** activity to the canvas.
+3. Start with a blank canvas. Click: **Pipeline activity**
 
-4. Select it, and on the **Settings** tab, choose your `Load Sales` notebook.
+4. On the **Activities** tab, add a **Notebook** activity to the canvas.
 
-5. On the **Home** tab, save the pipeline.
+5. Select it, and on the **Settings** tab, choose your `Load Sales` notebook.
+
+6. On the **Home** tab, save the pipeline.
 
 
 ## Step 6: Run it, and check what happened

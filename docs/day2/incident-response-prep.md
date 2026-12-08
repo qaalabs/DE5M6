@@ -1,5 +1,15 @@
 # Day 2: Incident Communication
 
+!!! abstract "S10: Communicate downtime and issues with database access to stakeholders to mitigate the operational impact of unforeseen issues."
+
+!!! abstract "K30: The methods and techniques used to communicate messages to meet the needs of the audience."
+
+!!! abstract "S23: Present, communicate, and disseminate messages about the data product, tailoring the message and medium to the needs of the audience."
+
+!!! abstract "K23: How to undertake analysis and root cause investigation."
+
+!!! abstract "K28: Continuous improvement including how to: capture good practice and lessons learned."
+
 ## Why This Matters
 
 When a data platform fails, fixing it is only half the job. The other half is keeping people informed - managers, colleagues and other teams who depend on your data. Often the communication is harder than the technical fix.
@@ -59,6 +69,13 @@ What works:
 ### Real Incident Examples
 
 Pick **two** of these. For each one, look at how the company explained the problem, not just what went wrong. Notice how many of them started with **data**, not code: a bad DNS record, a file that grew too big, a policy row with blank fields.
+
+**Microsoft Outlook Global Outage - November 12, 2026**
+
+- *Outlook and Teams went down worldwide, with Microsoft repeatedly saying there was "no indication" of a cyberattack*
+- A hidden defect in a fix for Microsoft 365 networking gateway servers left them unresponsive under heavy load. Some capacity was already offline, so traffic was moved to healthy servers around the world, which spread the problem. A safeguard meant to contain it also failed.
+- **Link:** [The Guardian - what caused the Microsoft outage](https://www.theguardian.com/technology/2026/nov/16/microsoft-global-outage-cause)
+- **Key lesson:** Several small problems lined up at once - none of them would have caused the outage on its own
 
 **AWS us-east-1 Outage - October 20, 2025**
 
