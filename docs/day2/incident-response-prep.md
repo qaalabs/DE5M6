@@ -1,15 +1,5 @@
 # Day 2: Incident Communication
 
-!!! abstract "S10: Communicate downtime and issues with database access to stakeholders to mitigate the operational impact of unforeseen issues."
-
-!!! abstract "K30: The methods and techniques used to communicate messages to meet the needs of the audience."
-
-!!! abstract "S23: Present, communicate, and disseminate messages about the data product, tailoring the message and medium to the needs of the audience."
-
-!!! abstract "K23: How to undertake analysis and root cause investigation."
-
-!!! abstract "K28: Continuous improvement including how to: capture good practice and lessons learned."
-
 ## Why This Matters
 
 When a data platform fails, fixing it is only half the job. The other half is keeping people informed - managers, colleagues and other teams who depend on your data. Often the communication is harder than the technical fix.
@@ -148,3 +138,17 @@ Think about these questions for one of your incidents:
 - How did they balance speed (saying something quickly) against accuracy (saying the right thing)?
 
 !!! note "The goal isn't deep expertise - it's noticing the wording that works!"
+
+---
+
+## Relevant KSBs for this exercise
+
+!!! abstract "S10: Communicate downtime and issues with database access to stakeholders to mitigate the operational impact of unforeseen issues."
+
+!!! abstract "K30: The methods and techniques used to communicate messages to meet the needs of the audience."
+
+!!! abstract "S23: Present, communicate, and disseminate messages about the data product, tailoring the message and medium to the needs of the audience."
+
+!!! abstract "K23: How to undertake analysis and root cause investigation."
+
+!!! abstract "K28: Continuous improvement including how to: capture good practice and lessons learned."
