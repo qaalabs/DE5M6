@@ -6,12 +6,12 @@
 - [ ] **Slides**: Quality data - Why it matters
 - [ ] **Breakout**: [👥 Data quality dimensions](../day3/quality-dimensions.md)
 - [ ] **Report-Back**: Data quality dimensions
+- [ ] **Setup**: [Setup MS Fabric playground](../labs/run-inside-vm.md)
 
 ## ☕ Morning break
 
 ## Session 2
 
-- [ ] **Setup**: [Setup MS Fabric playground](../labs/run-inside-vm.md)
 - [ ] **Activity**: [Lab 3.1 ~ Medallion architecture](../day3/31-medallion.md)
 - [ ] **Discussion**: Data quality ~ Medallion architecture
 - [ ] **Practice**: [Lab 3.2 ~ Deployment pipelines](../day3/32-deployment-pipelines.md)

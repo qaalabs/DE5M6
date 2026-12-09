@@ -74,10 +74,10 @@
 - `09:40` **Slides**: [Quality data - Why it matters](day3/data-quality.md) (10 mins)
 - `09:50` **Breakout**: [👥 Data quality dimensions](day3/quality-dimensions.md) (20 mins)
 - `10:10` **Report-Back**: Data quality dimensions (20 mins)
+- `10:30` **Setup**: [Setup MS Fabric playground](labs/run-inside-vm.md) (10 mins)
 
 ### Session 2
 
-- `10:50` **Setup**: [Setup MS Fabric playground](labs/run-inside-vm.md) (10 mins)
 - `11:00` **Activity**: [Lab 3.1 ~ Medallion architecture](day3/31-medallion.md) (40 mins)
 - `11:40` **Discussion**: [Data quality ~ Medallion architecture](day3/quality-patterns.md) (20 mins)
 - `12:00` **Practice**: [Lab 3.2 ~ Deployment pipelines](day3/32-deployment-pipelines.md) (20 mins)
