@@ -3,17 +3,17 @@
 ## Session 1
 
 - [ ] **Slides**: 🌅 Welcome to day 4 of module 6
-- [ ] **Slides**: Introduction to technical debt
-- [ ] **Investigation**: [Read Dave's PR](../day4/technical-debt-review.md)
-- [ ] **Breakout**: 👥 Review your lens
-- [ ] **Report-Back**: Challenge round
+- [ ] **Slides**: [Continuous improvement](../day4/continuous-improvement.md)
+- [ ] **Slides**: [Technical debt](../day4/technical-debt.md)
+- [ ] **Slides**: [Updates and obsolescence](../day4/obsolescence.md)
+- [ ] **Activity**: [The Debt Budget](../day4/debt-budget.md)
 
 ## ☕ Morning break
 
 ## Session 2
 
-- [ ] **Discussion**: Would a pipeline have caught it?
-- [ ] **Practice**: Debt decision record
+- [ ] **Discussion**: Debrief
+- [ ] **Practice**: Your own debt card
 - [ ] [EPA presentation briefing](../day4/presentation.md)
 - [ ] **Activity**: Presentation prep
 

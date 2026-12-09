@@ -43,7 +43,10 @@ nav = [
     {"Data quality tools" = "day3/quality-tools.md"},
   ]},
   {"Day 4 ~ Improvement & Value" = [
-    {"Read Dave's PR" = "day4/technical-debt-review.md"},
+    {"Continuous improvement" = "day4/continuous-improvement.md"},
+    {"Technical debt" = "day4/technical-debt.md"},
+    {"Updates and obsolescence" = "day4/obsolescence.md"},
+    {"The Debt Budget" = "day4/debt-budget.md"},
     {"EPA presentation briefing" = "day4/presentation.md"},
   ]},
   {"Resources" = "resources.md"},
