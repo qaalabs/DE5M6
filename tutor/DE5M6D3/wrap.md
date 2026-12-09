@@ -1,6 +1,6 @@
 ## Wrap up the day with a summary
 
-- Tomorrow: someone else has been in bikezelo's code since you saw it - you'll review what they changed
+- Tomorrow: improving what's already running - technical debt and what to do about it
 
 ### Ask them to fill in the pulse survey
 

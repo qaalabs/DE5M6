@@ -1,7 +1,5 @@
 ## <mark>Continuous improvement ~ slides</mark>
 
-**Slides: slides/continuous-improvement.md**
-
 - Opens with the KSBs (S21, K28, B3) - the whole morning hangs off these
 - "Your pipeline works. Is it finished?" - take a few answers in chat
 - PDCA: stress the baseline in Plan, or Check can't prove anything got better

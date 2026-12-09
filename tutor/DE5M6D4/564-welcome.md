@@ -1,6 +1,7 @@
 ## Welcome to Day 4
 
 - Share the holding slide from 9:20
-- Yesterday you ran bikezelo and switched on its data quality rules - a working app, built properly
-- This morning: someone else has been in that code since. What happens when nobody reviews the changes?
-- This afternoon: your EPA practice presentations
+- Yesterday: quality rules on live data with bikezelo - stopping bad data getting in
+- This morning: theory, then the Debt Budget - a whole-class vote, one fix per round
+- The options are on the Debt Budget page if anyone wants them in front of them
+- This afternoon: EPA practice presentations - their own debt card can be the topic
