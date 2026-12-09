@@ -92,4 +92,9 @@ Decision:     fix now / schedule / accept
 Why:          one line
 ```
 
-Stuck? Pick a card from the game. Where have you seen something like it?
+Stuck? Think about your own work:
+
+- What do you do by hand every week?
+- What would stop working if one person was off for two weeks?
+- What does everyone know is wrong, but nobody has fixed?
+- What are you told not to touch?

@@ -70,3 +70,5 @@ Writing a lesson down is not the same as acting on it.
 1. Continuous improvement is ongoing and based on evidence - not a one-off
 2. Fixing technical debt has to be justified by value and risk
 3. Lessons learned should change what you do next time
+
+Read the thread out, then ask everyone to answer in chat: **which step does your team skip?** Most will say Check or Share the lesson - that's the point to end on. Fixes that nobody checks, and lessons nobody shares, are how the same debt comes back.
