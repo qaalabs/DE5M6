@@ -1,13 +1,9 @@
-## Introduction to Technical Debt
+## <mark>Technical debt ~ slides</mark>
 
 **Slides: slides/technical-debt.md**
 
-- Ends on "Dave's Release" - Dave has left, his PR goes to production Friday, you're the reviewer
-- Set breakout rooms now: one category per group (Security, Performance, Code Quality, Maintainability). Up to 5 per group is fine
-
-### Links for the WebEx Chat
-
-```text
-## GitHub Repo ~ TechMart 2026
-https://github.com/QAADE5/techmart-2026
-```
+- Not just bad code - config, tests, dependencies and processes too
+- Supplier example: the 2-day choice was reasonable AND it created debt
+- Doing the sums: if the code rarely changes, living with the debt is fine
+- Spend time on the priority grid and fix / schedule / accept - they're the tools for the game
+- Last slide: ask what their workplace calls it
