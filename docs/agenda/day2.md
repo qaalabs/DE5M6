@@ -36,5 +36,4 @@
 - [ ] **Discussion**: Workplace connections
 
 ## 🎁 Wrap
-- [ ] 
 
