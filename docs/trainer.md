@@ -106,12 +106,12 @@
 - `09:40` **Slides**: [Continuous improvement](day4/continuous-improvement.md) (10 mins)
 - `09:50` **Slides**: [Technical debt](day4/technical-debt.md) (10 mins)
 - `10:00` **Slides**: [Updates and obsolescence](day4/obsolescence.md) (10 mins)
-- `10:10` **Activity**: [The Debt Budget](day4/debt-budget.md) (30 mins)
+- `10:10` **Slides**: [The Debt Budget](day4/debt-budget.md) (30 mins)
 
 ### Session 2
 
-- `11:00` **Discussion**: Debrief (10 mins)
-- `11:10` **Practice**: Your own debt card (20 mins)
+- `11:00` **Discussion**: [Debrief](day4/debt-debrief.md) (10 mins)
+- `11:10` **Activity**: Your own debt card (20 mins)
 - `11:30` [EPA presentation briefing](day4/presentation.md) (10 mins)
 - `11:40` **Activity**: Presentation prep (40 mins)
 

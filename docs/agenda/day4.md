@@ -6,14 +6,14 @@
 - [ ] **Slides**: [Continuous improvement](../day4/continuous-improvement.md)
 - [ ] **Slides**: [Technical debt](../day4/technical-debt.md)
 - [ ] **Slides**: [Updates and obsolescence](../day4/obsolescence.md)
-- [ ] **Activity**: [The Debt Budget](../day4/debt-budget.md)
+- [ ] **Slides**: [The Debt Budget](../day4/debt-budget.md)
 
 ## ☕ Morning break
 
 ## Session 2
 
 - [ ] **Discussion**: Debrief
-- [ ] **Practice**: Your own debt card
+- [ ] **Activity**: Your own debt card
 - [ ] [EPA presentation briefing](../day4/presentation.md)
 - [ ] **Activity**: Presentation prep
 
