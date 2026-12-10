@@ -65,6 +65,8 @@ Most of your time goes on new work the business has asked for. There's only time
 
 ## Round 6 ~ Taking On New Debt
 
+*This round is different. There's nothing to fix - you're deciding how to take on new debt.*
+
 A new supplier feed must go live on **Friday**. Automating the load properly takes **one more week**.
 
 | | Option |
